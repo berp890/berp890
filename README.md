@@ -1,16 +1,18 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**berp890/berp890** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<a href="./assets/just%20a%20profile%20picture.png?raw=true">
+  <img src="./assets/just%20a%20profile%20picture.png?raw=true" width="380" alt="just a profile picture" />
+</a>
 
-Here are some ideas to get you started:
+<br/><br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="./assets/just%20a%20profile%20picture.png?raw=true">
+  <b>[DOWNLOAD]</b>
+</a>
+
+```text
+[STATUS] 404: Identity not found.
+[HINT]   Stop reading the text. Look closer at the image.
+```
+
+</div>
